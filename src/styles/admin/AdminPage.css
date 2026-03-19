@@ -1,0 +1,70 @@
+.admin-quick-stats-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.admin-qs-title {
+  font-size: clamp(13px, 1.2vw, 15px);
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.admin-qs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  flex: 1;
+}
+
+.admin-qs-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 13px;
+}
+
+.admin-qs-item:last-child { border-bottom: none; }
+
+.admin-qs-label { color: #64748b; font-weight: 500; }
+.admin-qs-value { font-weight: 700; color: #0f172a; }
+
+.pending-text { color: #FFAB00 !important; }
+.approved-text { color: #13C296 !important; }
+.rejected-text { color: #FA5C7C !important; }
+
+.admin-tip-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-quick-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.admin-qa-btn {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: opacity 0.2s, transform 0.1s;
+  color: white;
+}
+
+.admin-qa-btn:hover { opacity: 0.88; transform: translateX(2px); }
+.admin-qa-btn.new { background: linear-gradient(135deg, #5D87FF, #4570EA); }
+.admin-qa-btn.auction { background: linear-gradient(135deg, #FFAB00, #e09600); }
+.admin-qa-btn.history { background: linear-gradient(135deg, #13C296, #0fa07e); }
+
+body.dark .admin-qs-title { color: #e2e8f0; }
+body.dark .admin-qs-value { color: #e2e8f0; }
+body.dark .admin-qs-item { border-bottom-color: #334155; }

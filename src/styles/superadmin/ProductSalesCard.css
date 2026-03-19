@@ -1,0 +1,113 @@
+.product-sales-card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+}
+
+.product-sales-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.product-sales-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.product-chart-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.product-chart-wrapper {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  margin-bottom: 15px;
+}
+
+.product-chart-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.product-chart-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.best-seller-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #d1fae5;
+  color: #10b981;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.product-legend {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.legend-dot.blue {
+  background: #0ea5e9;
+}
+
+.legend-dot.purple {
+  background: #8b5cf6;
+}
+
+.legend-dot.green {
+  background: #10b981;
+}
+
+.legend-dot.pink {
+  background: #ec4899;
+}
+
+.legend-text {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.legend-value {
+  font-weight: 600;
+  color: #1e293b;
+  margin-right: 3px;
+}
+
+.product-note {
+  font-size: 12px;
+  color: #94a3b8;
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #f1f5f9;
+}

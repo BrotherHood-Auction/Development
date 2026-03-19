@@ -1,0 +1,220 @@
+.aec-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border: 1px solid #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.aec-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.aec-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0;
+}
+
+.aec-subtitle {
+  font-size: 12px;
+  color: #94a3b8;
+  margin: 2px 0 0;
+}
+
+.aec-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.aec-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.aec-badge.positive { background: #E6FFFA; color: #13C296; }
+.aec-badge.negative { background: #FFF0F3; color: #FA5C7C; }
+
+.aec-toggle {
+  display: flex;
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.aec-toggle button {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  color: #64748b;
+  transition: all 0.18s;
+  white-space: nowrap;
+}
+
+.aec-toggle button.active {
+  background: white;
+  color: #5D87FF;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.aec-month-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.aec-nav-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  cursor: pointer;
+  font-size: 16px;
+  color: #5D87FF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  transition: background 0.15s;
+}
+
+.aec-nav-btn:hover { background: #ECF2FF; }
+
+.aec-month-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  min-width: 90px;
+  text-align: center;
+}
+
+.aec-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.aec-chart { flex: 1; }
+
+.aec-chart *,
+.aec-chart *:focus,
+.aec-chart *:active {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.aec-click-hint {
+  font-size: 11px;
+  color: #cbd5e1;
+  text-align: center;
+  margin: 2px 0 0;
+}
+
+/* Price stats */
+.aec-price-stats {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 10px;
+  gap: 8px;
+}
+
+.aec-price-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.aec-price-period {
+  font-size: 11px;
+  font-weight: 600;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.aec-clear-btn {
+  font-size: 11px;
+  color: #5D87FF;
+  background: #ECF2FF;
+  border: none;
+  border-radius: 5px;
+  padding: 2px 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+.aec-clear-btn:hover { background: #dce8ff; }
+
+.aec-price-row {
+  display: flex;
+  align-items: center;
+}
+
+.aec-price-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.aec-price-divider {
+  width: 1px;
+  height: 32px;
+  background: #f1f5f9;
+  flex-shrink: 0;
+}
+
+.aec-price-label {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.aec-price-val {
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.aec-price-item.min .aec-price-val { color: #13C296; }
+.aec-price-item.avg .aec-price-val { color: #5D87FF; }
+.aec-price-item.max .aec-price-val { color: #FA5C7C; }
+
+/* Dark mode */
+body.dark .aec-card          { background: #1e293b; border-color: #334155; }
+body.dark .aec-title,
+body.dark .aec-value,
+body.dark .aec-month-label   { color: #e2e8f0; }
+body.dark .aec-toggle        { background: #0f172a; }
+body.dark .aec-toggle button.active { background: #334155; }
+body.dark .aec-nav-btn       { background: #334155; border-color: #475569; color: #5D87FF; }
+body.dark .aec-nav-btn:hover { background: #475569; }
+body.dark .aec-price-stats   { border-top-color: #334155; }
+body.dark .aec-price-divider { background: #334155; }
+body.dark .aec-click-hint    { color: #475569; }

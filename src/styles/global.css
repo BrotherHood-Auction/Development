@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+body.dark .sidebar {
+  background: #1e293b;
+  border-right-color: #334155;
+}
+
+body.dark .logo-text,
+body.dark .sidebar-user-name {
+  color: #e2e8f0;
+}
+
+body.dark .menu-item {
+  color: #94a3b8;
+}
+
+body.dark .menu-item:hover {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+body.dark .menu-item.active {
+  background: rgba(93,135,255,0.15);
+  color: #5D87FF;
+}
+
+body.dark .sidebar-user {
+  background: #334155;
+}
+
+body.dark .top-header {
+  background: #1e293b;
+  border-bottom-color: #334155;
+}
+
+body.dark .search-bar {
+  background: #334155;
+  border-color: #475569;
+}
+
+body.dark .search-bar input {
+  color: #e2e8f0;
+}
+
+body.dark .icon-btn {
+  background: #334155;
+  color: #94a3b8;
+}
+
+body.dark .icon-btn:hover {
+  background: #475569;
+  color: #e2e8f0;
+}
+
+body.dark .header-user {
+  border-color: #334155;
+}
+
+body.dark .header-user-name {
+  color: #e2e8f0;
+}
+
+body.dark .main-content {
+  background: #0f172a;
+}
+
+body.dark .superadmin-container {
+  background: #0f172a;
+}
+
+body.dark .earning-card,
+body.dark .congrats-card,
+body.dark .profit-card,
+body.dark .chart-card,
+body.dark .product-sales-card,
+body.dark .marketing-card,
+body.dark .india-map-card,
+body.dark .placeholder-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+body.dark .earning-title,
+body.dark .congrats-title,
+body.dark .profit-title,
+body.dark .chart-title,
+body.dark .india-map-title,
+body.dark .order-count,
+body.dark .earning-value,
+body.dark .profit-value,
+body.dark .stat-label,
+body.dark .stat-value,
+body.dark .placeholder-card h3 {
+  color: #e2e8f0;
+}
+
+body.dark .earning-subtitle,
+body.dark .congrats-subtitle,
+body.dark .profit-subtitle,
+body.dark .order-status,
+body.dark .method-name,
+body.dark .india-map-subtitle,
+body.dark .placeholder-card p {
+  color: #64748b;
+}
+
+body.dark .earning-methods {
+  border-top-color: #334155;
+}
+
+body.dark .congrats-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+body.dark .congrats-img {
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+}
+
+body.dark .india-map-footer {
+  border-top-color: #334155;
+}
+
+body.dark .india-map-container {
+  background: #1e293b;
+}
+
+body.dark .india-map-location {
+  color: #94a3b8;
+}
+
+body.dark .india-map-pct {
+  color: #e2e8f0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Admin dark mode */
+body.dark .history-count { background: rgba(93,135,255,0.15); }
+body.dark .submenu-item-active { background: rgba(93,135,255,0.15); color: #5D87FF; }

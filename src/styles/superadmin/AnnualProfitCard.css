@@ -1,0 +1,83 @@
+.profit-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border: 1px solid #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.profit-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0;
+}
+
+.profit-subtitle {
+  font-size: 12px;
+  color: #94a3b8;
+  margin: 2px 0 0;
+}
+
+.profit-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.profit-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.profit-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+
+.profit-badge.positive {
+  background: #E6FFFA;
+  color: #13C296;
+}
+
+.profit-chart {
+  display: flex;
+  justify-content: center;
+}
+
+.profit-legend {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding-top: 4px;
+}
+
+.profit-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.profit-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.profit-legend-label {
+  font-size: 12px;
+  color: #64748b;
+}

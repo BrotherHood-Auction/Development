@@ -1,0 +1,111 @@
+.earning-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  border: 1px solid #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.earning-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.earning-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+  margin: 0;
+}
+
+.earning-subtitle {
+  font-size: 12px;
+  color: #94a3b8;
+  margin: 2px 0 0;
+}
+
+.earning-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+
+.earning-badge.negative {
+  background: #FFF0F3;
+  color: #FA5C7C;
+}
+
+.earning-badge.positive {
+  background: #E6FFFA;
+  color: #13C296;
+}
+
+.earning-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.earning-chart {
+  flex: 1;
+}
+
+.earning-days {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 4px;
+}
+
+.earning-days span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.earning-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 12px;
+}
+
+.earning-method {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.method-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid;
+  flex-shrink: 0;
+}
+
+.method-dot.blue {
+  border-color: #5D87FF;
+  background: transparent;
+}
+
+.method-dot.gray {
+  border-color: #94a3b8;
+  background: transparent;
+}
+
+.method-name {
+  font-size: 13px;
+  color: #64748b;
+  flex: 1;
+}
+
+.method-pct {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0f172a;
+}
